@@ -79,6 +79,7 @@ serviceAccountKey.json
 
 # AI harness files (local-only, not part of the project)
 .agents/
+.claude/
 .sessions/
 docs/
 domain/
